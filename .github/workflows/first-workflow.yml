@@ -1,0 +1,16 @@
+name: First GitHub Action
+
+on: 
+  push:
+    branches:
+      - main   # Runs workflow when you push to main branch
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Say Hello
+        run: echo "🎉 Hello, GitHub Actions is working!"
